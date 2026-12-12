@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+frontend/dist/
+backend/dist/
+backend/data/*.db
+backend/data/*.db-*
+backend/.testdata/
+**/.testdata/
+backend/.env
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+.DS_Store
